@@ -1,6 +1,6 @@
 # Scoreflix
 
-The website for Scoreflix, an iPhone app that shows the rating of every movie and
+The website for Scoreflix, a phone app that shows the rating of every movie and
 series on your TV screen.
 
 https://edvintr.github.io/scoreflix-public/
