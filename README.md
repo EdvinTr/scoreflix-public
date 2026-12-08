@@ -1,12 +1,10 @@
-# scoreflix-public
+# Scoreflix
 
-The public pages for the Scoreflix iOS app, served by GitHub Pages:
-`https://edvintr.github.io/scoreflix-public/` with `privacy`, `terms` and `support`.
-The app links to these three (src/lib/legal-links.ts in scoreflix-native), and
-App Store Connect needs the privacy and support URLs.
+The website for Scoreflix, an iPhone app that shows the rating of every movie and
+series on your TV screen.
 
-Plain HTML and one stylesheet, no build step. Enable Pages from the `main`
-branch, root folder.
+https://edvintr.github.io/scoreflix-public/
 
-The contact address is written as `team.scoreflix{at}gmail{dot}com` so
-scrapers don't pick it up.
+- [Privacy policy](https://edvintr.github.io/scoreflix-public/privacy)
+- [Terms of use](https://edvintr.github.io/scoreflix-public/terms)
+- [Support](https://edvintr.github.io/scoreflix-public/support)
