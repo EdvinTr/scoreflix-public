@@ -82,3 +82,25 @@ footer a { color: var(--muted); }
   .phone:has(+ .phone), .phone + .phone { width: min(210px, 52vw); }
   .phone + .phone { margin-left: -4.5rem; }
 }
+
+/* Background: soft violet light that drifts slowly. */
+body::before, body::after {
+  content: ""; position: fixed; inset: -25%; z-index: -2; pointer-events: none; will-change: transform;
+}
+body::before {
+  background:
+    radial-gradient(38% 32% at 18% 22%, rgba(142, 81, 255, .34), transparent 70%),
+    radial-gradient(34% 30% at 82% 72%, rgba(91, 61, 245, .28), transparent 70%);
+  animation: drift-a 26s ease-in-out infinite alternate;
+}
+body::after {
+  background:
+    radial-gradient(28% 26% at 72% 18%, rgba(196, 180, 255, .14), transparent 70%),
+    radial-gradient(34% 30% at 28% 86%, rgba(142, 81, 255, .24), transparent 70%);
+  animation: drift-b 34s ease-in-out infinite alternate;
+}
+@keyframes drift-a { to { transform: translate(7%, 5%) rotate(10deg) scale(1.1); } }
+@keyframes drift-b { to { transform: translate(-6%, -7%) rotate(-12deg) scale(1.12); } }
+@media (prefers-reduced-motion: reduce) {
+  body::before, body::after { animation: none; }
+}
