@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy – Scoreflix</title>
+<meta name="description" content="How Scoreflix handles your data.">
+<meta name="theme-color" content="#0b0b0f">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+<a class="brand" href="./">Score<span>flix</span></a>
+<nav aria-label="Main"><a href="privacy" aria-current="page">Privacy policy</a><a href="terms">Terms of use</a><a href="support">Support</a></nav>
+</header>
+<main id="content">
+<h1>Privacy policy</h1>
+<p class="meta">Effective from December 8, 2026.</p>
+<p class="lead">Scoreflix reads film and series titles from a photo of your screen and shows their ratings. This policy explains what we collect, why, who helps us, and what you can do about it.</p>
+
+<h2>Who we are</h2>
+<p>Scoreflix is made by Edvin Trönnberg, Sweden, who is responsible for your data (the "controller" under the GDPR). Contact: <span class="email">team.scoreflix{at}gmail{dot}com</span>.</p>
+
+<h2>Your scan photos</h2>
+<p>When you scan, the photo is sent to the Scoreflix server and on to an AI service that reads the text in it: currently Google Gemini, with Anthropic's Claude as an alternative. The app asks for your agreement to this before your first scan. The AI service returns the titles it read, and Scoreflix matches them to ratings.</p>
+<ul>
+<li>Scoreflix doesn't store your photos on its servers after the scan.</li>
+<li>Google and Anthropic process the photo on our behalf, under their terms for paid API customers, and don't use it to train their models.</li>
+<li>History on your phone keeps the photo of your latest 20 scans if "Save scan photos" is on in Menu (it is by default). These stay on your phone, are never uploaded again and never added to your photo library.</li>
+<li>The titles found in a scan are kept in History on your phone only. The server keeps a record that a scan happened (when, whether it worked, how many titles, and the AI model's usage), not the titles or the photo.</li>
+</ul>
+
+<h2>What we store</h2>
+<table>
+<thead><tr><th>Data</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>A random install id made by the app</td><td>To count the free scans of an app that isn't signed in.</td></tr>
+<tr><td>Your IP address</td><td>To limit free scans per network per day. Kept only in the server's memory and forgotten each day; not saved in the database.</td></tr>
+<tr><td>Account: email address, sign-in method (Apple, Google or email code) and an account id</td><td>To sign you in and keep your credits, ratings and watchlist across phones. Only if you sign in.</td></tr>
+<tr><td>Credits and purchases: your balance, each change to it, and the App Store transaction of each credit pack</td><td>To give you the credits you paid for exactly once, and for accounting.</td></tr>
+<tr><td>Your ratings and watchlist</td><td>To show them to you. Ratings also count, without your name, toward each title's score.</td></tr>
+<tr><td>Scan records (see above)</td><td>To charge the right number of credits, and to follow cost and reliability.</td></tr>
+<tr><td>Crash and error reports</td><td>To find and fix bugs. Always on.</td></tr>
+<tr><td>Usage statistics: which screens and features are used</td><td>To improve Scoreflix. Only if you turn on "Share usage statistics" (off unless you do), and then linked to your account if you're signed in.</td></tr>
+</tbody>
+</table>
+<p>We don't collect your location, contacts or advertising id, don't show ads, and don't track you across other companies' apps or websites. We never sell your data.</p>
+
+<h2>Legal bases</h2>
+<ul>
+<li><strong>Contract</strong> (GDPR art. 6(1)(b)): scanning, your account, credits, purchases, ratings and watchlist.</li>
+<li><strong>Consent</strong> (art. 6(1)(a)): sending photos to the AI service, and usage statistics. You can withdraw consent for statistics in Menu at any time.</li>
+<li><strong>Legitimate interest</strong> (art. 6(1)(f)): crash reports, limiting free scans to prevent abuse, and keeping one free signup grant per email address.</li>
+<li><strong>Legal obligation</strong> (art. 6(1)(c)): keeping purchase records for bookkeeping.</li>
+</ul>
+
+<h2>Who helps us</h2>
+<table>
+<thead><tr><th>Service</th><th>What for</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td>Microsoft Azure</td><td>The server, database and server logs</td><td>EU</td></tr>
+<tr><td>Clerk</td><td>Sign-in and accounts</td><td>USA</td></tr>
+<tr><td>Google (Gemini API)</td><td>Reading titles from scan photos</td><td>USA</td></tr>
+<tr><td>Anthropic (Claude API)</td><td>Reading titles from scan photos, as an alternative to Google</td><td>USA</td></tr>
+<tr><td>PostHog</td><td>Crash reports and, if you opted in, usage statistics</td><td>EU (Germany)</td></tr>
+<tr><td>Apple and Google</td><td>Sign in with Apple, Sign in with Google, and App Store purchases</td><td>Under their own privacy policies</td></tr>
+</tbody>
+</table>
+<p>Where data goes to the USA, it is protected by the EU–US Data Privacy Framework or the EU's Standard Contractual Clauses.</p>
+
+<h2>How long we keep it</h2>
+<ul>
+<li>Account, ratings and watchlist: until you delete your account.</li>
+<li>Scan photos: not kept by us after the scan. On your phone, until you delete them or the scan leaves History.</li>
+<li>Server logs: up to 90 days.</li>
+<li>Crash reports and usage statistics: up to 12 months.</li>
+<li>Purchase and credit records: as long as bookkeeping law requires (7 years in Sweden), without your email.</li>
+</ul>
+
+<h2 id="deleting-your-account">Deleting your account</h2>
+<p>In the app, go to <strong>Menu → Delete account</strong>. This deletes your account at Clerk and, on our side, erases your email and account id, and deletes your ratings and watchlist. What remains can no longer be tied to you: the record of your scans and the credit and purchase records needed for bookkeeping. A keyed hash of your email address is kept so a new account with the same email doesn't get the free signup credits again; the email can't be read back from it. Unused credits are lost. If you can't use the app, email <span class="email">team.scoreflix{at}gmail{dot}com</span> from the address you signed in with and we'll delete the account within a month.</p>
+<p>Backups and logs may contain your email until they expire, at most 90 days after deletion.</p>
+
+<h2>Your rights</h2>
+<p>You can ask for a copy of your data, have it corrected or deleted, object to how we use it, or withdraw consent. Write to <span class="email">team.scoreflix{at}gmail{dot}com</span>. You can also complain to the Swedish Authority for Privacy Protection (<a href="https://www.imy.se/en/">IMY</a>) or the data protection authority where you live.</p>
+
+<h2>Children</h2>
+<p>Scoreflix isn't directed at children under 13, and we don't knowingly collect their data. If you believe a child has given us data, contact us and we'll delete it.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes in a way that matters to you, we'll tell you in the app before the change applies. The date at the top shows when it last changed.</p>
+</main>
+<footer>
+<span>© 2026 Scoreflix</span> <a href="privacy">Privacy policy</a> <a href="terms">Terms of use</a> <a href="support">Support</a>
+</footer>
+</body>
+</html>
